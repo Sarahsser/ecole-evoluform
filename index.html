@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta information pour le codage des caractères et les paramètres de la fenêtre d'affichage -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de la page web -->
+    <title>École ÉvoluForm</title>
+    <!-- Lien vers la feuille de style CSS externe -->
+    <link rel="stylesheet" href="styles2.css">
+    <!-- Script Font Awesome pour les icônes -->
+    <script src="https://kit.fontawesome.com/b99e675b6e.js"></script>
+    <!-- Lien vers la feuille de style Font Awesome externe -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="images/—Pngtree—korean bear costume flower sticker_6859832.png" type="image/png">
+</head>
+<body>
+
+<!-- Div principale pour contenir la barre latérale et le contenu principal -->
+<div class="wrapper">
+    <!-- Section de la barre latérale -->
+    <div class="sidebar">
+        <!-- Bouton pour basculer le menu de la barre latérale -->
+        <button id="toggle-btn"><i class="fas fa-bars"></i></button>
+        <!-- En-tête de la barre latérale -->
+        <h2>à propos </h2>
+        <!-- Liste de navigation -->
+        <ul>
+            <!-- Lien vers la page d'accueil -->
+            <li><a href="index.html"><i class="fas fa-home"></i><span class="home">home</span></a></li>
+            <!-- Menu déroulant pour les noms -->
+            <li>
+                <a href="#"><i class="fas fa-user"></i> nom et prenom <i class="fas fa-caret-down arrow"></i></a>
+                <ul class="dropdown">
+                    <li><a href="#">Student One</a></li>
+                    <li><a href="#">Student Two</a></li>
+                    <li><a href="#">Student Three</a></li>
+                </ul>
+            </li>
+            <!-- Menu déroulant pour les adresses email -->
+            <li>
+                <a href="#"><i class="fas fa-envelope"></i> adresse email <i class="fas fa-caret-down arrow"></i></a>
+                <ul class="dropdown">
+                    <li><p></p><a href="#">student1@<br>university.com</a></p></li>
+                    <li><a href="#">student2@<br>university.com</a></li>
+                    <li><a href="#">student3@<br>university.com</a></li>
+                </ul>
+            </li>
+            <!-- Menu déroulant pour le groupe et la section -->
+            <li>
+                <a href="#"><i class="fas fa-school"></i> groupe et section <i class="fas fa-caret-down arrow"></i></a>
+                <ul class="dropdown">
+                    <li><a href="#">groupe : 1  <br>  section : 1</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Section de contenu principal -->
+    <div class="main_content">
+        <!-- En-tête du contenu principal -->
+        <header>
+            <h1>École ÉvoluForm de formations</h1>
+        </header>
+
+        <!-- Section principale du contenu -->
+        <main>
+            <!-- Section de description principale -->
+            <section class="main-description">
+                <h2>Bienvenue à notre École de Formation</h2>
+                <p>Notre école offre des formations de haute qualité dans divers domaines. Nous nous engageons à fournir les meilleures formations pour améliorer vos compétences.</p>
+                <!-- Article sur la formation en informatique -->
+                <article>
+                    <h3>Formation en Informatique</h3>
+                    <img src="images/informatique.jpg" alt="Illustration Formation Informatique">
+                    <p>Formation en développement, réseaux, sécurité, et plus encore.</p>
+                    <a href="formation1.html">En savoir plus</a>
+                </article>
+                <!-- Article sur la formation en marketing -->
+                <article>
+                    <h3>Formation en Marketing</h3>
+                    <img src="images/marketing.jpg" alt="Illustration Formation Marketing">
+                    <p>Apprenez les stratégies de marketing moderne et digital.</p>
+                    <a href="formation2.html">En savoir plus</a>
+                </article>
+                <!-- Article sur la formation en management -->
+                <article>
+                    <h3>Formation en Management</h3>
+                    <img src="images/management.jpg" alt="Illustration Formation Management">
+                    <p>Développez vos compétences en gestion et leadership.</p>
+                    <a href="formation3.html">En savoir plus</a>
+                </article>
+            </section>
+            <!-- Section de promotions -->
+            <aside>   
+                <h2><i class="fas fa-gift"></i> Promotions !</h2>    
+                <div class="navbar">
+                    <div class="promotion-container">
+                        <!-- Contenu des promotions -->
+                    </div>
+                </div>
+            </aside>
+            <!-- Section des commentaires -->
+            <section class="comments">
+                <h2>Commentaires</h2>
+                <!-- Liste des commentaires -->
+                <div id="comments-list">
+                    <p><strong>Email:</strong> student1@university.com</p><p><strong>Commentaire:</strong> &lt;3! </p>
+                    <p><strong>Email:</strong> student2@university.com</p><p><strong>Commentaire:</strong> hello!! </p>
+                    <p><strong>Email:</strong> student3@university.com</p><p><strong>Commentaire:</strong> great. </p>
+                </div>
+                <!-- Formulaire pour ajouter un commentaire -->
+                <form id="comment-form">
+                    <label for="email">Votre Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="comment">Votre Commentaire:</label>
+                    <textarea id="comment" name="comment" required></textarea>
+                    <button type="submit">Envoyer Commentaire</button>
+                </form>
+            </section>
+        </main>
+    </div>
+</div>
+<!-- Liens vers les fichiers JavaScript -->
+<script src="script3.js"></script>
+<script src="script2.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# DB credentials - NEVER commit these
+load_comments.php
+submit_comment.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

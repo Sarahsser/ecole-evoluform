@@ -1,0 +1,555 @@
+@import url('https://fonts.googleapis.com/css?family=Josefin+Sans&display=swap');
+
+/* Définition des styles globaux pour le corps du document */
+body {
+    font-family: 'Josefin Sans', sans-serif; /* Police de caractères pour le corps du texte */
+    background-color: #f3f5f9; /* Couleur de fond mise à jour */
+    color: #333; /* Couleur du texte */
+    margin: 0; /* Suppression des marges par défaut */
+    padding: 0; /* Suppression des marges intérieures par défaut */
+}
+
+/* Styles pour l'en-tête */
+header {
+    background-color: #fadadd; /* Couleur de fond */
+    color: #fff; /* Couleur du texte */
+    text-align: center; /* Centrer le texte */
+    padding: 20px 0; /* Espacement intérieur en haut et en bas */
+    background-image: url('header-background.jpg'); /* Image de fond */
+    background-size: cover; /* Couvrir toute la zone de l'en-tête */
+    background-position: center; /* Centrer l'image de fond */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre portée */
+}
+
+/* Style du titre principal dans l'en-tête */
+header h1 {
+    margin: 0; /* Suppression des marges */
+    font-size: 1.5em; /* Taille de la police */
+}
+
+/* Styles pour les listes de navigation */
+nav ul {
+    list-style: none; /* Suppression des puces */
+    padding: 0; /* Suppression des marges intérieures */
+    margin: 0; /* Suppression des marges extérieures */
+}
+
+/* Styles pour les éléments de liste de navigation */
+nav li {
+    display: inline-block; /* Affichage en ligne */
+    margin: 0 10px; /* Espacement entre les éléments */
+}
+
+/* Styles pour les icônes de navigation */
+nav .icon {
+    margin-right: 5px; /* Espacement à droite des icônes */
+}
+
+/* Styles pour le contenu principal */
+main {
+    display: flex; /* Utilisation de la flexbox */
+    flex-wrap: wrap; /* Envelopper les éléments si nécessaire */
+    padding: 20px; /* Espacement intérieur */
+}
+
+/* Styles pour la section de description principale */
+.main-description {
+    flex: 3; /* Prendre 3 parts de l'espace disponible */
+    margin-right: 20px; /* Espacement à droite */
+    background: #fff; /* Fond blanc */
+    border-radius: 10px; /* Coins arrondis */
+    padding: 20px; /* Espacement intérieur */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+}
+
+/* Styles pour le titre dans la section de description principale */
+.main-description h2 {
+    color: #ea99a1; /* Couleur du texte */
+    text-align: center; /* Centrer le texte */
+    font-size: 2em; /* Taille de la police */
+    margin-bottom: 20px; /* Espacement en bas */
+}
+
+/* Styles pour le paragraphe dans la section de description principale */
+.main-description p {
+    text-align: center; /* Centrer le texte */
+    font-size: 1.2em; /* Taille de la police */
+    margin-bottom: 40px; /* Espacement en bas */
+    line-height: 1.6; /* Hauteur de ligne */
+}
+
+/* Styles pour les articles dans la section de description principale */
+.main-description article {
+    background-color: #f9f9f9; /* Couleur de fond */
+    border-radius: 10px; /* Coins arrondis */
+    padding: 20px; /* Espacement intérieur */
+    margin-bottom: 20px; /* Espacement en bas */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Ombre portée */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transitions pour les transformations et les ombres */
+}
+
+/* Effets au survol pour les articles */
+.main-description article:hover {
+    transform: translateY(-5px); /* Translation vers le haut */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée plus prononcée */
+}
+
+/* Styles pour les titres des articles */
+.main-description article h3 {
+    color: #333; /* Couleur du texte */
+    font-size: 1.5em; /* Taille de la police */
+    margin-bottom: 10px; /* Espacement en bas */
+}
+
+/* Styles pour les images dans les articles */
+.main-description article img {
+    width: 100%; /* Largeur de l'image */
+    height: auto; /* Hauteur automatique */
+    border-radius: 10px; /* Coins arrondis */
+    margin-bottom: 15px; /* Espacement en bas */
+}
+
+/* Styles pour les paragraphes dans les articles */
+.main-description article p {
+    font-size: 1.1em; /* Taille de la police */
+    margin-bottom: 15px; /* Espacement en bas */
+}
+
+/* Styles pour les liens dans les articles */
+.main-description article a {
+    display: inline-block; /* Affichage en ligne */
+    padding: 10px 20px; /* Espacement intérieur */
+    background-color: #ea99a1; /* Couleur de fond */
+    color: #fff; /* Couleur du texte */
+    border-radius: 5px; /* Coins arrondis */
+    text-decoration: none; /* Suppression de la décoration de texte */
+    transition: background-color 0.3s ease; /* Transition pour la couleur de fond */
+}
+
+/* Effets au survol pour les liens dans les articles */
+.main-description article a:hover {
+    background-color: #d77474; /* Changement de couleur de fond au survol */
+}
+
+/* Styles pour la section de l'aside */
+aside {
+    flex: 1; /* Prendre 1 part de l'espace disponible */
+    background-color: #fff; /* Fond blanc */
+    padding: 20px; /* Espacement intérieur */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+}
+
+/* Styles pour le titre dans l'aside */
+aside h2 {
+    color: #ea99a1; /* Couleur du texte */
+}
+
+/* Styles pour la section des commentaires */
+.comments {
+    flex: 1 100%; /* Prendre toute la largeur disponible */
+    margin-top: 20px; /* Espacement en haut */
+}
+
+/* Styles pour le titre dans la section des commentaires */
+.comments h2 {
+    color: #ea99a1; /* Couleur du texte */
+}
+
+/* Styles pour le formulaire des commentaires */
+#comment-form {
+    display: flex; /* Utilisation de la flexbox */
+    flex-direction: column; /* Disposition en colonne */
+    background: #fff; /* Fond blanc */
+    padding: 20px; /* Espacement intérieur */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+}
+
+/* Styles pour les étiquettes dans le formulaire des commentaires */
+#comment-form label {
+    margin: 5px 0; /* Espacement vertical */
+    color: #333; /* Couleur du texte */
+}
+
+/* Styles pour les champs de saisie et les zones de texte dans le formulaire des commentaires */
+#comment-form input, #comment-form textarea {
+    padding: 10px; /* Espacement intérieur */
+    margin-bottom: 10px; /* Espacement en bas */
+    border: 1px solid #ccc; /* Bordure */
+    border-radius: 5px; /* Coins arrondis */
+    font-family: 'Josefin Sans', sans-serif; /* Police de caractères */
+    font-size: 1em; /* Taille de la police */
+}
+
+/* Styles pour le bouton du formulaire des commentaires */
+#comment-form button {
+    background-color: #ea99a1; /* Couleur de fond */
+    color: #fff; /* Couleur du texte */
+    padding: 10px; /* Espacement intérieur */
+    border: none; /* Suppression de la bordure */
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer; /* Curseur pointeur */
+    transition: background-color 0.3s ease; /* Transition pour la couleur de fond */
+}
+
+/* Effets au survol pour le bouton du formulaire des commentaires */
+#comment-form button:hover {
+    background-color: #d77474; /* Changement de couleur de fond au survol */
+}
+
+/* Styles globaux pour les marges, les paddings et la boîte de bordure */
+* {
+    margin: 0; /* Suppression des marges */
+    padding: 0; /* Suppression des marges intérieures */
+    box-sizing: border-box; /* Boîte de bordure */
+    list-style: none; /* Suppression des puces de liste */
+    text-decoration: none; /* Suppression de la décoration de texte */
+    font-family: 'Josefin Sans', sans-serif; /* Police de caractères */
+}
+
+/* Styles pour le wrapper */
+.wrapper {
+    display: flex; /* Utilisation de la flexbox */
+    position: relative; /* Positionnement relatif */
+}
+
+/* Styles pour la barre latérale */
+.wrapper .sidebar {
+    width: 200px; /* Largeur */
+    height: 100%; /* Hauteur */
+    background: #ea99a1; /* Couleur de fond */
+    padding: 30px 0; /* Espacement intérieur en haut et en bas */
+    position: fixed; /* Positionnement fixe */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    transition: transform 0.3s; /* Transition pour la transformation */
+    z-index: 1000; /* Assurer que la barre latérale est au-dessus des autres éléments */
+}
+
+/* Styles pour la barre latérale lorsque réduite */
+.wrapper .sidebar.collapsed {
+    transform: translateX(-100%); /* Translation vers la gauche */
+}
+
+/* Styles pour le titre dans la barre latérale */
+.wrapper .sidebar h2 {
+    color: #fff; /* Couleur du texte */
+    text-transform: uppercase; /* Texte en majuscules */
+    text-align: center; /* Centrer le texte */
+    margin-bottom: 30px; /* Espacement en bas */
+}
+
+/* Styles pour les listes dans la barre latérale */
+.wrapper .sidebar ul {
+    padding-left: 0; /* Suppression des marges intérieures à gauche */
+}
+
+/* Styles pour les éléments de liste dans la barre latérale */
+.wrapper .sidebar ul li {
+    padding: 15px; /* Espacement intérieur */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Bordure en bas */
+    position: relative; /* Positionnement relatif */
+}
+
+/* Styles pour les liens dans la barre latérale */
+.wrapper .sidebar ul li a {
+    color: #ffffff; /* Couleur du texte */
+    display: flex; /* Utilisation de la flexbox */
+    justify-content: space-between; /* Espacement entre les éléments */
+    align-items: center; /* Alignement centré */
+    font-size: 1em; /* Taille de la police */
+    transition: color 0.3s ease; /* Transition pour la couleur */
+}
+
+/* Styles pour les flèches dans la barre latérale */
+.wrapper .sidebar ul li .arrow {
+    margin-left: auto; /* Espacement à gauche automatique */
+    transition: transform 0.3s; /* Transition pour la transformation */
+}
+
+/* Styles pour les sous-listes dans la barre latérale */
+.wrapper .sidebar ul li .dropdown {
+    display: none; /* Affichage caché */
+    padding-left: 20px; /* Espacement intérieur à gauche */
+    background: #d77474; /* Couleur de fond */
+}
+
+/* Styles pour les sous-listes ouvertes dans la barre latérale */
+.wrapper .sidebar ul li.open .dropdown {
+    display: block; /* Affichage bloqué */
+}
+
+/* Styles pour les flèches dans les sous-listes ouvertes */
+.wrapper .sidebar ul li.open .arrow {
+    transform: rotate(180deg); /* Rotation de la flèche */
+}
+
+/* Styles pour les éléments de liste au survol */
+.wrapper .sidebar ul li:hover {
+    background-color: #d77474; /* Changement de couleur de fond au survol */
+}
+
+/* Styles pour les liens au survol dans les éléments de liste */
+.wrapper .sidebar ul li:hover a {
+    color: #fff; /* Changement de couleur du texte au survol */
+}
+
+/* Styles pour le bouton de bascule */
+.wrapper .sidebar #toggle-btn {
+    position: absolute; /* Positionnement absolu */
+    top: 10px; /* Distance du haut */
+    right: -30px; /* Distance de la droite */
+    background: #ea99a1; /* Couleur de fond */
+    border: none; /* Suppression de la bordure */
+    color: #fff; /* Couleur du texte */
+    cursor: pointer; /* Curseur pointeur */
+    font-size: 1.5em; /* Taille de la police */
+    padding: 10px; /* Espacement intérieur */
+    border-radius: 50%; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    transition: transform 0.3s; /* Transition pour la transformation */
+}
+
+/* Styles pour le contenu principal */
+.wrapper .main_content {
+    width: calc(100% - 200px); /* Largeur calculée */
+    margin-left: 200px; /* Marge à gauche */
+    padding: 20px; /* Espacement intérieur */
+    background: #fff; /* Fond blanc */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    transition: margin-left 0.3s, width 0.3s; /* Transitions pour les marges et la largeur */
+}
+
+/* Styles pour le contenu principal réduit */
+.wrapper .main_content.collapsed {
+    width: 100%; /* Largeur totale */
+    margin-left: 0; /* Suppression de la marge à gauche */
+}
+
+/* Styles pour la section de description principale */
+.main_content {
+    flex: 1; /* Prendre toute la place disponible */
+    padding: 20px; /* Espacement intérieur */
+}
+
+/* Styles pour la description principale */
+.main_description {
+    margin-bottom: 20px; /* Espacement en bas */
+}
+
+/* Styles pour les titres dans la description principale */
+.main_description h2 {
+    color: #ea99a1; /* Couleur du texte */
+    margin-bottom: 10px; /* Espacement en bas */
+}
+
+/* Styles pour les paragraphes dans la description principale */
+.main_description p {
+    color: #333; /* Couleur du texte */
+    margin-bottom: 20px; /* Espacement en bas */
+}
+
+/* Styles pour les articles dans la description principale */
+.main_description article {
+    margin-bottom: 20px; /* Espacement en bas */
+}
+
+/* Styles pour les titres des articles dans la description principale */
+.main_description article h3 {
+    color: #d77474; /* Couleur du texte */
+    margin-bottom: 10px; /* Espacement en bas */
+}
+
+/* Styles pour la section des commentaires */
+.comments {
+    margin-top: 20px; /* Espacement en haut */
+}
+
+/* Styles pour les titres dans la section des commentaires */
+.comments h2 {
+    color: #ea99a1; /* Couleur du texte */
+    margin-bottom: 10px; /* Espacement en bas */
+}
+
+/* Styles pour la liste des commentaires */
+#comments-list {
+    background-color: #fff; /* Fond blanc */
+    padding: 20px; /* Espacement intérieur */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    margin-top: 20px; /* Espacement en haut */
+}
+
+/* Styles pour les paragraphes dans la liste des commentaires */
+#comments-list p {
+    margin: 10px 0; /* Espacement vertical */
+    padding: 10px; /* Espacement intérieur */
+    border-radius: 5px; /* Coins arrondis */
+    background-color: #f9f9f9; /* Couleur de fond */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Ombre portée */
+}
+
+/* Styles pour les éléments en gras dans les commentaires */
+#comments-list p strong {
+    color: #ea99a1; /* Couleur du texte */
+    font-weight: bold; /* Gras */
+}
+
+/* Styles additionnels pour la section de promotion */
+.navbar {
+    display: flex; /* Utilisation de la flexbox */
+    flex-direction: column; /* Disposition en colonne */
+    align-items: center; /* Alignement centré */
+    overflow-y: auto; /* Défilement vertical si le contenu déborde */
+    height: 100%; /* Prendre toute la hauteur disponible */
+}
+
+/* Styles pour le titre de la promotion */
+.promotion-container h2 {
+    text-align: center; /* Centrer le texte */
+    margin: 20px 0; /* Espacement vertical */
+    font-size: 1.5em; /* Taille de la police */
+    color: #ea99a1; /* Couleur du texte */
+}
+
+/* Styles pour le conteneur de défilement */
+.scroll-container {
+    width: 100%; /* Largeur totale */
+    display: flex; /* Utilisation de la flexbox */
+    justify-content: center; /* Centrer le contenu */
+}
+
+/* Styles pour les promotions */
+.promotion {
+    padding: 10px; /* Espacement intérieur */
+    font-size: 1.2em; /* Taille de la police */
+    background-color: unset; /* Suppression de la couleur de fond */
+    border: 1px solid #f2f2f2; /* Bordure */
+    margin: 5px 0; /* Espacement vertical */
+    width: 90%; /* Largeur */
+    text-align: center; /* Centrer le texte */
+    white-space: nowrap; /* Ne pas retourner à la ligne */
+    overflow: hidden; /* Dépassement caché */
+    box-sizing: border-box; /* Modèle de boîte */
+    animation: marquee 10s linear infinite; /* Animation de défilement */
+}
+
+/* Définition de l'animation de défilement */
+@keyframes marquee {
+    from {
+        transform: translateX(100%); /* Départ à droite */
+    }
+    to {
+        transform: translateX(-100%); /* Fin à gauche */
+    }
+}
+
+/* Assurer que le bouton de bascule amène et retire la barre latérale */
+.wrapper .sidebar.collapsed {
+    transform: translateX(-100%); /* Translation vers la gauche */
+}
+
+/* Styles pour le contenu principal réduit */
+.wrapper .main_content.collapsed {
+    width: 100%; /* Largeur totale */
+    margin-left: 0; /* Suppression de la marge à gauche */
+}
+
+/* Styles pour la conception responsive */
+@media (max-width: 768px) {
+    /* Styles pour l'en-tête */
+    header {
+        flex-direction: column; /* Disposition en colonne */
+        height: auto; /* Hauteur automatique */
+    }
+
+    /* Styles pour le titre de l'en-tête */
+    header h1 {
+        margin-bottom: 10px; /* Espacement en bas */
+    }
+
+    /* Styles pour la navigation */
+    nav ul {
+        display: flex; /* Utilisation de la flexbox */
+        flex-direction: column; /* Disposition en colonne */
+        align-items: center; /* Alignement centré */
+    }
+
+    /* Styles pour le conteneur principal */
+    .wrapper {
+        flex-direction: column; /* Disposition en colonne */
+    }
+
+    /* Styles pour la barre latérale */
+    .wrapper .sidebar {
+        width: 100%; /* Largeur totale */
+        height: auto; /* Hauteur automatique */
+        position: relative; /* Positionnement relatif */
+        transform: translateX(0); /* Assurer qu'elle commence à la bonne position */
+    }
+
+    /* Styles pour le contenu principal */
+    .wrapper .main_content {
+        width: 100%; /* Largeur totale */
+        margin-left: 0; /* Suppression de la marge à gauche */
+    }
+
+    /* Styles pour la description principale */
+    .main-description {
+        flex: 1; /* Prendre toute la place disponible */
+        margin-right: 0; /* Suppression de la marge à droite */
+        margin-bottom: 20px; /* Espacement en bas */
+    }
+
+    /* Styles pour l'élément aside */
+    aside {
+        margin-top: 20px; /* Espacement en haut */
+    }
+
+    /* Styles pour les images dans les articles */
+    .main-description article img {
+        width: 100%; /* Largeur totale */
+        height: auto; /* Hauteur automatique */
+    }
+}
+
+/* Styles pour les très petits écrans */
+@media (max-width: 480px) {
+    /* Styles pour le titre de l'en-tête */
+    header h1 {
+        font-size: 1.2em; /* Taille de la police */
+    }
+
+    /* Styles pour les titres dans la description principale */
+    .main-description h2 {
+        font-size: 1.5em; /* Taille de la police */
+    }
+
+    /* Styles pour les paragraphes dans la description principale */
+    .main-description p {
+        font-size: 1em; /* Taille de la police */
+    }
+
+    /* Styles pour les titres des articles dans la description principale */
+    .main-description article h3 {
+        font-size: 1.2em; /* Taille de la police */
+    }
+
+    /* Styles pour les paragraphes dans les articles */
+    .main-description article p {
+        font-size: 1em; /* Taille de la police */
+    }
+
+    /* Styles pour les liens dans les articles */
+    .main-description article a {
+        padding: 8px 16px; /* Espacement intérieur */
+        font-size: 0.9em; /* Taille de la police */
+    }
+}
+
+/* Styles pour l'élément de classe home */
+.home {
+    margin-right: auto; /* Marge automatique à droite */
+}
+

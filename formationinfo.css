@@ -1,0 +1,315 @@
+/* General styles */
+body {
+    font-family: 'Comic Sans MS', 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffebf0;
+    color: #333;
+}
+
+/* Header styles */
+header {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.header-bg {
+    width: 80%;
+    margin: 20px auto;
+    border: 5px solid #ea99a1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    animation: slideIn 1s forwards;
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.header-bg img {
+    width: 100%;
+    height: auto;
+}
+
+.header-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(250, 218, 221, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.header-title {
+    font-size: 3em;
+    color: #ea99a1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title i {
+    margin-right: 10px;
+}
+
+/* Main content styles */
+main {
+    padding: 20px;
+    text-align: center; /* Center content in main */
+}
+
+.course-section {
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #ea99a1; /* Darker pink border */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.course-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.course-text {
+    flex: 1;
+    padding: 20px;
+    max-width: 600px;
+}
+
+.course-text p {
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.course-section img {
+    flex: 1;
+    max-width: 400px; /* Set a larger maximum width for the images */
+    height: auto;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.hidden-text {
+    display: none;
+}
+
+h2 {
+    color: #ea99a1;
+    display: flex;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+h2 i {
+    margin-right: 10px;
+}
+
+h2 em {
+    font-style: normal;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+footer {
+    background-color: #ea99a1;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.cute-image {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid #ea99a1; /* Darker pink border */
+    background-color: #fff;
+    padding: 10px;
+}
+
+/* Button Styles */
+.button {
+    display: inline-block;
+    background-color: #ea99a1;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #d87b8a;
+}
+
+/* Toggle button styles */
+.toggle-button {
+    background-color: #ea99a1;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.toggle-button:hover {
+    background-color: #d87b8a;
+}
+
+.wrapper {
+    display: flex; /* Utilisation de la flexbox */
+    position: relative; /* Positionnement relatif */
+    min-height: 100vh;
+}
+
+/* Styles pour la barre latérale */
+.wrapper .sidebar {
+    width: 200px; /* Largeur */
+    height: 100%; /* Hauteur */
+    background: #ea99a1; /* Couleur de fond */
+    padding: 30px 0; /* Espacement intérieur en haut et en bas */
+    position: fixed; /* Positionnement fixe */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    top: 0;
+    left: 0;
+    transition: all 0.3s ease; /* Transition pour la transformation */
+    z-index: 1000; /* Assurer que la barre latérale est au-dessus des autres éléments */
+}
+
+/* Styles pour la barre latérale lorsque réduite */
+.wrapper .sidebar.collapsed {
+    left: -200px; /* Translation vers la gauche */
+}
+
+/* Styles pour le titre dans la barre latérale */
+.wrapper .sidebar h2 {
+    color: #fff; /* Couleur du texte */
+    text-transform: uppercase; /* Texte en majuscules */
+    text-align: center; /* Centrer le texte */
+    margin-bottom: 30px; /* Espacement en bas */
+}
+
+/* Styles pour les listes dans la barre latérale */
+.wrapper .sidebar ul {
+    padding-left: 0; /* Suppression des marges intérieures à gauche */
+    list-style: none;
+}
+
+/* Styles pour les éléments de liste dans la barre latérale */
+.wrapper .sidebar ul li {
+    padding: 15px; /* Espacement intérieur */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Bordure en bas */
+    position: relative; /* Positionnement relatif */
+}
+
+/* Styles pour les liens dans la barre latérale */
+.wrapper .sidebar ul li a {
+    color: #ffffff; /* Couleur du texte */
+    display: flex; /* Utilisation de la flexbox */
+    justify-content: space-between; /* Espacement entre les éléments */
+    align-items: center; /* Alignement centré */
+    font-size: 1em; /* Taille de la police */
+    transition: color 0.3s ease; /* Transition pour la couleur */
+    text-decoration: none;
+}
+
+/* Styles pour les flèches dans la barre latérale */
+.wrapper .sidebar ul li .arrow {
+    margin-left: auto; /* Espacement à gauche automatique */
+    transition: transform 0.3s; /* Transition pour la transformation */
+}
+
+/* Styles pour les sous-listes dans la barre latérale */
+.wrapper .sidebar ul li .dropdown {
+    display: none; /* Affichage caché */
+    padding-left: 20px; /* Espacement intérieur à gauche */
+    background: #d77474; /* Couleur de fond */
+}
+
+/* Styles pour les sous-listes ouvertes dans la barre latérale */
+.wrapper .sidebar ul li.open .dropdown {
+    display: block; /* Affichage bloqué */
+}
+
+/* Styles pour les flèches dans les sous-listes ouvertes */
+.wrapper .sidebar ul li.open .arrow {
+    transform: rotate(180deg); /* Rotation de la flèche */
+}
+
+/* Styles pour les éléments de liste au survol */
+.wrapper .sidebar ul li:hover {
+    background-color: #d77474; /* Changement de couleur de fond au survol */
+}
+
+/* Styles pour les liens au survol dans les éléments de liste */
+.wrapper .sidebar ul li:hover a {
+    color: #fff; /* Changement de couleur du texte au survol */
+}
+
+/* Styles pour le bouton de bascule */
+.wrapper .sidebar #toggle-btn {
+    position: absolute; /* Positionnement absolu */
+    top: 10px; /* Distance du haut */
+    right: -30px; /* Distance de la droite */
+    background: #ea99a1; /* Couleur de fond */
+    border: none; /* Suppression de la bordure */
+    color: #fff; /* Couleur du texte */
+    cursor: pointer; /* Curseur pointeur */
+    font-size: 1.5em; /* Taille de la police */
+    padding: 10px; /* Espacement intérieur */
+    border-radius: 50%; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    transition: transform 0.3s; /* Transition pour la transformation */
+}
+
+/* Styles pour le contenu principal */
+.wrapper .main_content {
+    width: calc(100% - 200px); /* Largeur calculée */
+    margin-left: 200px; /* Marge à gauche */
+    padding: 20px; /* Espacement intérieur */
+    background: #fff; /* Fond blanc */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre portée */
+    transition: margin-left 0.3s, width 0.3s; /* Transitions pour les marges et la largeur */
+}
+
+/* Styles pour le contenu principal réduit */
+.wrapper .main_content.collapsed {
+    width: 100%; /* Largeur totale */
+    margin-left: 0; /* Suppression de la marge à gauche */
+}
+
+/* Assurer que le bouton de bascule amène et retire la barre latérale */
+.wrapper .sidebar.collapsed {
+    transform: translateX(-100%); /* Translation vers la gauche */
+}
+
+/* Styles pour le contenu principal réduit */
+.wrapper .main_content.collapsed {
+    width: 100%; /* Largeur totale */
+    margin-left: 0; /* Suppression de la marge à gauche */
+}
+.home{
+    margin-right: auto;
+}
